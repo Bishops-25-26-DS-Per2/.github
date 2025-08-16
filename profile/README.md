@@ -1,0 +1,1 @@
+This is the Github Organization for The Bishop's School's Data Structures course, Period 2 for the 25-26 school year, taught by Dr. J.
